@@ -1,0 +1,182 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Karla", sans-serif;
+}
+
+
+header{
+    height: 100vh;
+    background-image: url("../images/bg.png");
+    padding: 0 104px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.loginPage{
+    width: 504px;
+    height: 528px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 40px;
+}
+.SignUp{
+    width: 504px;
+    height: 528px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 40px;
+}
+.ForgetPass{
+    width: 504px;
+    height: 320px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 40px;
+}
+.Verity{
+    width: 504px;
+    height: 296px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding: 40px;
+}
+
+
+/* p */
+
+p{
+    color: #37454d;
+    font-size: 14px;
+    padding-bottom: 32px;
+}
+.One{
+    color: black;
+    padding-top: 8px;
+}
+.p{
+    text-align: center;
+    padding-bottom: 16px;
+}
+.p2{
+    padding-bottom: 0;
+}
+.ForgetPass h1{
+    font-weight: bold
+}
+
+.Verity .VerityH1{
+    text-align: center;
+}
+
+/* a */
+
+a{
+    text-decoration: none;
+    color: #ff6f6b;
+}
+a.button{
+    color: white;
+    text-decoration: none;
+}
+
+/* input */
+
+.input{
+    width: 424px;
+    height: 40px;
+    border:  0.5px solid #9ba2a6;
+    border-radius: 5px;
+    padding: 16px;
+    margin-bottom: 24px;
+}
+.loginPage .container{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+
+}
+#form{
+    height: 136px;
+    width: 416px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+#form .contect{
+    height: 64px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+}
+#form .contect .inputSec{
+    width: 200;
+    height: 40px;
+    border:  0.5px solid #9ba2a6;
+    border-radius: 5px;
+    padding: 16px;
+}
+.label{
+font-size: 14px;
+padding-bottom: 4px;
+font-weight: bold;
+color: #37454d;
+}
+.Verity .code .input{
+    width: 48px;
+    height: 48px;
+    border:  0.5px solid #9ba2a6;
+    border-radius: 3px;
+}
+.Verity .code{
+    display: flex;
+    justify-content: center;
+    padding-top: 28px;
+    gap: 8px;
+}
+
+/* buttons */
+
+.Btns{
+    width: 424px;
+    height: 40px;
+    border:  0.5px solid #9ba2a6;
+    border-radius: 5px;
+    background-color: #276968;
+    color: white;
+    font-size: 16px;
+}
+.BtnsSec{
+    width: 136px;
+    height: 40px;
+    background-color: white;
+    border:  0.5px solid #9ba2a6;
+    border-radius: 5px;
+}
+
+/* sodo class */
+
+.BtnsSec:hover{
+    background-color: #f0f0f0;
+}
+.Btns:hover{
+    background-color:rgb(39, 105, 104 ,0.8);
+}
+.input:focus{
+    border: 0.5px solid #276968;
+    outline: none;
+}
+#form .contect .inputSec:focus{
+    border: 0.5px solid #276968;
+    outline: none;
+}
+.Verity .code .input:focus{
+    border: 0.5px solid #276968;
+    outline: none;
+}
